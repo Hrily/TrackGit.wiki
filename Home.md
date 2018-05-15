@@ -1,0 +1,18 @@
+Welcome to the TrackGit wiki!
+
+Here you will find the progress of this project.
+
+### Week 0 (April 23 - April 29)
++ Introductory blog
++ Started on Dynamic Tracker menu
+
+### Week 1 (April 30 - May 6)
++ Setup environment
++ Build Haiku on Haiku
++ Solved Message not being received by Tracker bug.
+
+### Week 2 (May 7 - May 12)
++ Started with TrackGit
++ Tried to add icon to project, but failed, need to investigate
++ Integration of LibGit2 failed with some header errors. Getting help from mentors to solve it.
++ Started to learn how to use BLayoutBuilder.

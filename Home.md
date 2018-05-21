@@ -16,3 +16,10 @@ Here you will find the progress of this project.
 + Tried to add icon to project, but failed, need to investigate
 + Integration of LibGit2 failed with some header errors. Getting help from mentors to solve it.
 + Started to learn how to use BLayoutBuilder.
+
+### Week 3 (May 13 - May 20)
++ Created Clone Window.
++ Created Clone command, some error in ssl object.
++ Implemented Init of empty repository.
++ Added Init Test.
++ Added Doxygen API documentation.

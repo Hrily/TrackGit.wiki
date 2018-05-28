@@ -5,7 +5,7 @@ Here you will find the progress of this project.
 
 ### Week 0 (April 23 - April 29)
 
-+ Introductory blog
++ Introductory blog [link](https://www.haiku-os.org/blog/hrily/2018-04-25_gsoc_2018_trackgit_-_git_addon_for_tracker/)
 + Started on Dynamic Tracker menu
 
 
@@ -15,6 +15,8 @@ Here you will find the progress of this project.
 + Build Haiku on Haiku
 + Solved Message not being received by Tracker bug.
 
+[Progress Report 1](https://www.haiku-os.org/blog/hrily/2018-05-07_gsoc_2018_-_trackgit_progress_report_1/)
+
 
 ### Week 2 (May 7 - May 12)
 
@@ -22,6 +24,8 @@ Here you will find the progress of this project.
 + Tried to add icon to project, but failed, need to investigate
 + Integration of LibGit2 failed with some header errors. Getting help from mentors to solve it.
 + Started to learn how to use BLayoutBuilder.
+
+[Progress Report 2](https://www.haiku-os.org/blog/hrily/2018-05-15_gsoc_2018_-_trackgit_progress_report_2/)
 
 
 ### Week 3 (May 13 - May 20)
@@ -31,6 +35,8 @@ Here you will find the progress of this project.
 + Implemented Init of empty repository.
 + Added Init Test.
 + Added Doxygen API documentation.
+
+[Progress Report 3](https://www.haiku-os.org/blog/hrily/2018-05-21_gsoc_2018_-_trackgit_progress_report_3/)
 
 
 ### Week 4 (May 21 - May 27)

@@ -5,7 +5,7 @@ Here you will find the progress of this project.
 
 ### Week 0 (April 23 - April 29)
 
-+ Introductory blog [link](https://www.haiku-os.org/blog/hrily/2018-04-25_gsoc_2018_trackgit_-_git_addon_for_tracker/)
++ Introductory blog [(link)](https://www.haiku-os.org/blog/hrily/2018-04-25_gsoc_2018_trackgit_-_git_addon_for_tracker/)
 + Started on Dynamic Tracker menu
 
 

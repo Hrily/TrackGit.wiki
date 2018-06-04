@@ -44,3 +44,13 @@ Here you will find the progress of this project.
 + Solved a bug in Status.
 + Learnt to use Haiku Debugger.
 + Solved Clone command ssl error.
+
+[Progress Report 4](https://www.haiku-os.org/blog/hrily/2018-05-28_gsoc_2018_-_trackgit_progress_report_4/)
+
+
+### Week 5 (May 28 - June 3)
++ Added Status Test.
++ Implemented Status Window.
++ Implemented TrackGit Application.
+
+[Progress Report 5](https://www.haiku-os.org/blog/hrily/2018-06-04_gsoc_2018_-_trackgit_progress_report_5/)

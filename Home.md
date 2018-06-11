@@ -54,3 +54,9 @@ Here you will find the progress of this project.
 + Implemented TrackGit Application.
 
 [Progress Report 5](https://www.haiku-os.org/blog/hrily/2018-06-04_gsoc_2018_-_trackgit_progress_report_5/)
+
+
+### Week 6 (June 4 - June 10)
++ Addressed Stephens comments.
++ Made clone process threaded.
++ Implmented Clone progress Window.

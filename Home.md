@@ -59,4 +59,4 @@ Here you will find the progress of this project.
 ### Week 6 (June 4 - June 10)
 + Addressed Stephens comments.
 + Made clone process threaded.
-+ Implmented Clone progress Window.
++ Implemented Clone progress Window.

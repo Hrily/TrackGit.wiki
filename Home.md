@@ -62,4 +62,4 @@ Here you will find the progress of this project.
 + Implemented Clone progress Window.
 
 
-[Progress Report 5](https://www.haiku-os.org/blog/hrily/2018-06-11_gsoc_2018_-_trackgit_progress_report_6/)
+[Progress Report 6](https://www.haiku-os.org/blog/hrily/2018-06-11_gsoc_2018_-_trackgit_progress_report_6/)

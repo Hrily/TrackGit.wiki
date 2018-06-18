@@ -61,5 +61,11 @@ Here you will find the progress of this project.
 + Made clone process threaded.
 + Implemented Clone progress Window.
 
-
 [Progress Report 6](https://www.haiku-os.org/blog/hrily/2018-06-11_gsoc_2018_-_trackgit_progress_report_6/)
+
+
+### Week 7 (June 11 - June 17)
++ Addressed comments on [merge request](https://review.haiku-os.org/#/c/164/) on Haiku.
++ Implemented Add Files command (add selected files).
++ Implemented Add All files (if no files are selected).
++ Addressed Stephens comments on last weeks commits.

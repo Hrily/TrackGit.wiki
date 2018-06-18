@@ -69,3 +69,5 @@ Here you will find the progress of this project.
 + Implemented Add Files command (add selected files).
 + Implemented Add All files (if no files are selected).
 + Addressed Stephen's comments on last weeks commits.
+
+[Progress Report 7](https://www.haiku-os.org/blog/hrily/2018-06-18_gsoc_2018_-_trackgit_progress_report_7/)

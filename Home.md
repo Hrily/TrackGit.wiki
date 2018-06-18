@@ -57,7 +57,7 @@ Here you will find the progress of this project.
 
 
 ### Week 6 (June 4 - June 10)
-+ Addressed Stephens comments regarding coding conventions and some optimizations.
++ Addressed Stephen's comments regarding coding conventions and some optimizations.
 + Made clone process threaded.
 + Implemented Clone progress Window.
 
@@ -68,4 +68,4 @@ Here you will find the progress of this project.
 + Addressed comments on [merge request](https://review.haiku-os.org/#/c/164/) on Haiku.
 + Implemented Add Files command (add selected files).
 + Implemented Add All files (if no files are selected).
-+ Addressed Stephens comments on last weeks commits.
++ Addressed Stephen's comments on last weeks commits.

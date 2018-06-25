@@ -71,3 +71,7 @@ Here you will find the progress of this project.
 + Addressed Stephen's comments on last weeks commits.
 
 [Progress Report 7](https://www.haiku-os.org/blog/hrily/2018-06-18_gsoc_2018_-_trackgit_progress_report_7/)
+
+### Week 8 (June 18 - June 24)
++ Implemented Commit command
++ Added test for commit command

@@ -72,12 +72,21 @@ Here you will find the progress of this project.
 
 [Progress Report 7](https://www.haiku-os.org/blog/hrily/2018-06-18_gsoc_2018_-_trackgit_progress_report_7/)
 
+
 ### Week 8 (June 18 - June 24)
 + Implemented Commit command.
 + Added test for commit command.
 
 [Progress Report 8](https://www.haiku-os.org/blog/hrily/2018-06-25_gsoc_2018_-_trackgit_progress_report_8/)
 
+
 ### Week 9 (June 25 - July 1)
 + Implemented Pull command.
 + Implemented Conflicts Window.
+
+[Progress Report 9](https://www.haiku-os.org/blog/hrily/2018-07-02_gsoc_2018_-_trackgit_progress_report_9/)
+
+
+### Week 10 (July 2 - July 8)
++ Implemented Show conflicts Window.
++ Implemented Push command.

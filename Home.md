@@ -90,3 +90,8 @@ Here you will find the progress of this project.
 ### Week 10 (July 2 - July 8)
 + Implemented Show conflicts Window.
 + Implemented Push command.
+
+
+### Week 11 (July 9 - July 15)
++ Implemented Create Branch.
++ Implemented Switch Branch.

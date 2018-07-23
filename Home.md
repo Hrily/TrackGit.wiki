@@ -103,3 +103,5 @@ Here you will find the progress of this project.
 
 ### Week 12 (July 16 - July 22)
 + Implemented Log Viewer.
+
+[Progress Report 12](https://www.haiku-os.org/blog/hrily/2018-07-23_gsoc_2018_-_trackgit_progress_report_12/)

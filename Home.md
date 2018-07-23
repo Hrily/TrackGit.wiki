@@ -91,7 +91,15 @@ Here you will find the progress of this project.
 + Implemented Show conflicts Window.
 + Implemented Push command.
 
+[Progress Report 10](https://www.haiku-os.org/blog/hrily/2018-07-09_gsoc_2018_-_trackgit_progress_report_10/)
+
 
 ### Week 11 (July 9 - July 15)
 + Implemented Create Branch.
 + Implemented Switch Branch.
+
+[Progress Report 11](https://www.haiku-os.org/blog/hrily/2018-07-14_gsoc_2018_-_trackgit_progress_report_11/)
+
+
+### Week 12 (July 16 - July 22)
++ Implemented Log Viewer.

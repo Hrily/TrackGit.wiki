@@ -105,3 +105,7 @@ Here you will find the progress of this project.
 + Implemented Log Viewer.
 
 [Progress Report 12](https://www.haiku-os.org/blog/hrily/2018-07-23_gsoc_2018_-_trackgit_progress_report_12/)
+
+### Week 13 (July 23 - July 29)
++ Added progress bar to Clone window.
++ Added link to open file in Status window.
